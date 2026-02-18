@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/brewhaus-pos/static/js/main.110bdab8.js",
+    "index.html": "/brewhaus-pos/index.html",
+    "main.110bdab8.js.map": "/brewhaus-pos/static/js/main.110bdab8.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.110bdab8.js"
+  ]
+}
